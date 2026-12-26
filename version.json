@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "1.2.1",
+  "versionCode": 5,
+  "versionName": "1.2.2",
   "apkUrl": "https://github.com/banseok/creditcard-tracker-apk/raw/main/CardTracker-debug.apk",
-  "releaseNotes": "베네핏 기간별 탭(전체/매월/분기별/반기별/연간)에 미사용(남은) 베네핏 개수 표시, AI 컨시어지 자동 실행 방지 및 United 회원연도 베네핏 수정",
+  "releaseNotes": "2026년 최신 카드 연회비·베네핏(Amex Platinum $895, CSR $795, Bilt 2.0 등) 반영 및 웹앱과 공용 외부 카드 카탈로그(catalog/card-catalog.json) 실시간 연동",
   "updatedAt": "2026-12-26"
 }

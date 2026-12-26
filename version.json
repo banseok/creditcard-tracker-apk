@@ -1,7 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2.0",
+  "versionCode": 4,
+  "versionName": "1.2.1",
   "apkUrl": "https://github.com/banseok/creditcard-tracker-apk/raw/main/CardTracker-debug.apk",
-  "releaseNotes": "✨ Gemini AI 기능 추가 (카드 컨시어지 & 연회비 킵/캔슬 진단, 마일모아 핫딜 AI 맞춤 분석, 카드·베네핏 자동 채우기) 및 마일모아 최신 딜 정렬 개선",
-  "updatedAt": "2026-11-15"
+  "releaseNotes": "베네핏 기간별 탭(전체/매월/분기별/반기별/연간)에 미사용(남은) 베네핏 개수 표시, AI 컨시어지 자동 실행 방지 및 United 회원연도 베네핏 수정",
+  "updatedAt": "2026-12-26"
 }

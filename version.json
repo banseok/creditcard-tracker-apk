@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "1.2.3",
+  "versionCode": 7,
+  "versionName": "1.2.4",
   "apkUrl": "https://github.com/banseok/creditcard-tracker-apk/raw/main/CardTracker-debug.apk",
-  "releaseNotes": "Google Drive 백업 복원 시 관련 백업 파일(.json)을 자동 검색해 최신순 목록으로 선택·복원 기능 추가",
+  "releaseNotes": "공개 배포 전 개인 스프레드시트 기본 URL 및 개인 흔적 제거, 회원연도 기본 만료일 중립화",
   "updatedAt": "2026-12-27"
 }

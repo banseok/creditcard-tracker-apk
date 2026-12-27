@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "1.2.2",
+  "versionCode": 6,
+  "versionName": "1.2.3",
   "apkUrl": "https://github.com/banseok/creditcard-tracker-apk/raw/main/CardTracker-debug.apk",
-  "releaseNotes": "2026년 최신 카드 연회비·베네핏(Amex Platinum $895, CSR $795, Bilt 2.0 등) 반영 및 웹앱과 공용 외부 카드 카탈로그(catalog/card-catalog.json) 실시간 연동",
-  "updatedAt": "2026-12-26"
+  "releaseNotes": "Google Drive 백업 복원 시 관련 백업 파일(.json)을 자동 검색해 최신순 목록으로 선택·복원 기능 추가",
+  "updatedAt": "2026-12-27"
 }
